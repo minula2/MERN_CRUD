@@ -1,0 +1,13 @@
+.dashboard-container {
+  display: flex;
+}
+
+.main-content h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.main-content p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
